@@ -370,23 +370,6 @@ function initCookieBanner() {
   });
 }
 
-function initVercelAnalytics() {
-  const host = window.location.hostname;
-  if (!host || host === 'localhost' || host === '127.0.0.1') return;
-  if (document.querySelector('script[src="/_vercel/insights/script.js"]')) return;
-
-  window.va =
-    window.va ||
-    function () {
-      (window.vaq = window.vaq || []).push(arguments);
-    };
-
-  const script = document.createElement('script');
-  script.defer = true;
-  script.src = '/_vercel/insights/script.js';
-  document.head.appendChild(script);
-}
-
 export function initSiteShell() {
   renderHeader();
   renderFooter();
@@ -395,7 +378,6 @@ export function initSiteShell() {
   initNavigationControls();
   initCookieBanner();
   initAdSlots();
-  initVercelAnalytics();
 }
 
 // Auto-initialize shell on every page that imports ui.js

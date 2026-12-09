@@ -8,7 +8,7 @@
  */
 export const ADS_CONFIG = {
   enabled: false, // Set to true after Google AdSense approval
-  showPlaceholdersInDev: true, // Keep reserved boxes visible before AdSense approval
+  showPlaceholdersInDev: false, // Keep reserved boxes visible before AdSense approval
   publisherId: 'ca-pub-XXXXXXXXXXXXXXXX',
   slots: {
     headerBanner: '1111111111', // Horizontal leaderboard below sticky header

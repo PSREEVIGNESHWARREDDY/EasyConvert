@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://easyconvert.example/sitemap.xml
+Sitemap: https://easyconvert-delta.vercel.app/sitemap.xml

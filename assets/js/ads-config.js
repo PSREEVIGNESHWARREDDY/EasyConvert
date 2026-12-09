@@ -7,9 +7,9 @@
  * 3. Set `enabled: true` when ready to serve live ads (ads still wait for cookie consent).
  */
 export const ADS_CONFIG = {
-  enabled: false, // Set to true after Google AdSense approval
+  enabled: true, // Enabled with your AdSense publisher ID (loads after cookie consent)
   showPlaceholdersInDev: false, // Keep reserved boxes visible before AdSense approval
-  publisherId: 'ca-pub-XXXXXXXXXXXXXXXX',
+  publisherId: 'ca-pub-3550286983211544',
   slots: {
     headerBanner: '1111111111', // Horizontal leaderboard below sticky header
     toolSidebar: '2222222222',  // Rectangle in sidebar / below tool options

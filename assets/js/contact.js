@@ -19,7 +19,7 @@ form?.addEventListener('submit', (e) => {
   // Static site demo handler: replace with Formspree / Web3Forms / backend API when deployed
   statusBox.className = 'alert alert-success';
   statusBox.innerHTML =
-    '<div><strong>Message prepared!</strong> This static site uses client-side form validation. Connect your form endpoint (e.g. Formspree, Netlify Forms, or your backend API) or email <strong>support@easyconvert.example</strong> directly.</div>';
+    '<div><strong>Message prepared!</strong> This static site uses client-side form validation. Connect your form endpoint (e.g. Formspree, Netlify Forms, or your backend API) or email <strong>cams.psvr@gmail.com</strong> directly.</div>';
   statusBox.classList.remove('hidden');
   form.reset();
 });

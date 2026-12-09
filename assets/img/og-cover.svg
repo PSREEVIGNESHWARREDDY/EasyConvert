@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0B1120"/>
+  <circle cx="1020" cy="120" r="240" fill="#3B5BDB" fill-opacity="0.22"/>
+  <circle cx="180" cy="540" r="220" fill="#0CA678" fill-opacity="0.18"/>
+  <rect x="96" y="165" width="88" height="88" rx="22" fill="#3B5BDB"/>
+  <path d="M124 185h22l14 14v34a5 5 0 0 1-5 5h-31a5 5 0 0 1-5-5v-43a5 5 0 0 1 5-5z" fill="#FFFFFF"/>
+  <path d="M146 185v14h14" fill="#DBE4FF"/>
+  <path d="M129 213l8 8 15-15" stroke="#0CA678" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="208" y="226" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800">EasyConvert</text>
+  <text x="96" y="330" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800">Free PDF Tools, Processed</text>
+  <text x="96" y="400" fill="#20C997" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800">Privately in Your Browser</text>
+  <text x="96" y="475" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500">Merge · Split · Compress · Images to PDF · PDF to Images · Rotate — Zero Server Uploads</text>
+</svg>

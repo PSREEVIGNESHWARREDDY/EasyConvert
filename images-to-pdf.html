@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://pagead2.googlesyndication.com https://www.google.com https://googleads.g.doubleclick.net; connect-src 'self' blob: https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net; worker-src 'self' blob: https://cdn.jsdelivr.net; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; object-src 'none'; base-uri 'self';" />
+  <title>Images to PDF Online Free — Convert JPG &amp; PNG to PDF | EasyConvert</title>
+  <meta name="description" content="Convert JPG and PNG images to PDF free in your browser. Drag to reorder photos, pick A4, Letter, or Fit-to-Image size, orientation, and margins privately." />
+  <meta name="keywords" content="images to pdf online free, jpg to pdf, png to pdf, photos to pdf browser" />
+  <link rel="canonical" href="https://easyconvert.example/images-to-pdf.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Images to PDF Online Free — EasyConvert" />
+  <meta property="og:description" content="Turn JPG and PNG images into a clean PDF locally in your browser with custom layout options." />
+  <meta property="og:url" content="https://easyconvert.example/images-to-pdf.html" />
+  <meta property="og:image" content="https://easyconvert.example/assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/tools.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "EasyConvert Images to PDF",
+        "url": "https://easyconvert.example/images-to-pdf.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Convert JPG and PNG photos to PDF directly in your browser with A4, Letter, and Fit sizing."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which image formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EasyConvert supports JPG/JPEG and PNG images, validated locally in your browser before building the PDF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I match each page to the exact photo size?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Select Fit to Image under Page Size so each PDF page matches the exact dimensions of its image."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="ad-slot-wrapper">
+        <span class="ad-slot-label">Advertisement</span>
+        <div class="ad-slot ad-slot--banner" data-ad-slot="headerBanner" data-ad-format="horizontal" data-size-hint="728&times;90 / Responsive Leaderboard"></div>
+      </div>
+
+      <section class="tool-page-header">
+        <span class="privacy-pill">Processed Locally &bull; Files Never Leave Your Device</span>
+        <h1>Images to PDF Converter</h1>
+        <p>Turn JPG and PNG photos into a polished multi-page PDF. Drag to reorder, choose page size, orientation, and margins.</p>
+      </section>
+
+      <div class="tool-workspace-layout tool-workspace-layout--with-sidebar">
+        <section class="tool-card-shell" aria-label="Images to PDF workspace">
+          <div id="tool-error-box" class="alert alert-danger hidden" role="alert" style="margin-bottom: 1rem;">
+            <strong>Error:</strong> <span id="tool-error-text"></span>
+          </div>
+
+          <div id="stage-upload">
+            <div class="dropzone" id="tool-dropzone" tabindex="0" role="button" aria-label="Upload JPG or PNG images">
+              <input type="file" id="tool-file-input" accept="image/jpeg,image/png,.jpg,.jpeg,.png" multiple class="sr-only" />
+              <div class="dropzone-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+              <h2>Drop your JPG or PNG images here</h2>
+              <p class="dropzone-hint">Select one or more photos (up to 100 MB each) to combine into a PDF.</p>
+              <div class="dropzone-actions">
+                <button type="button" class="btn btn-primary btn-lg" id="tool-browse-btn">Select Images</button>
+              </div>
+              <div class="dropzone-privacy-note">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                100% browser-based &mdash; zero server uploads
+              </div>
+            </div>
+          </div>
+
+          <div id="stage-options" class="hidden">
+            <input type="file" id="tool-add-more-input" accept="image/jpeg,image/png,.jpg,.jpeg,.png" multiple class="sr-only" />
+            <div class="workspace-toolbar">
+              <div class="workspace-summary" id="img2pdf-workspace-summary">0 Images</div>
+              <div class="workspace-toolbar-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="tool-add-more-btn">+ Add Images</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="workspace-clear-btn">Clear All</button>
+              </div>
+            </div>
+
+            <ul class="file-list" id="img2pdf-file-list" aria-label="Selected images in page order"></ul>
+
+            <div class="options-panel">
+              <h3>Page Layout</h3>
+              <div class="options-grid options-grid--3">
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label" for="img2pdf-pagesize">Page Size</label>
+                  <select id="img2pdf-pagesize" class="form-control">
+                    <option value="a4" selected>A4 (210 &times; 297 mm)</option>
+                    <option value="letter">US Letter (8.5 &times; 11 in)</option>
+                    <option value="fit">Fit to Image Size</option>
+                  </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label" for="img2pdf-orientation">Orientation</label>
+                  <select id="img2pdf-orientation" class="form-control">
+                    <option value="auto" selected>Auto (Match Image)</option>
+                    <option value="portrait">Portrait</option>
+                    <option value="landscape">Landscape</option>
+                  </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label" for="img2pdf-margin">Page Margin</label>
+                  <select id="img2pdf-margin" class="form-control">
+                    <option value="0">No Margin (0 pt)</option>
+                    <option value="24" selected>Small Margin (24 pt)</option>
+                    <option value="48">Wide Margin (48 pt)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="process-action-bar">
+              <span style="font-size: 0.85rem; color: var(--color-text-subtle);">Drag rows to reorder pages in your PDF.</span>
+              <button type="button" class="btn btn-primary btn-lg" id="img2pdf-process-btn">Create PDF</button>
+            </div>
+          </div>
+
+          <div id="stage-progress" class="progress-state hidden" aria-live="polite">
+            <div class="progress-spinner" aria-hidden="true"></div>
+            <h2>Building your PDF...</h2>
+            <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-bar-fill" id="progress-bar-fill"></div>
+            </div>
+            <p class="progress-status-text" id="progress-status-text">Embedding images...</p>
+          </div>
+
+          <div id="stage-result" class="result-state hidden">
+            <div class="result-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h2>Your PDF is Ready!</h2>
+            <p id="result-summary" style="color: var(--color-text-muted);"></p>
+            <div class="result-stats" id="result-stats"></div>
+            <div id="result-warning" class="alert alert-warning hidden" style="margin-bottom: 1rem;"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-accent btn-lg" id="result-download-btn">Download PDF</button>
+              <button type="button" class="btn btn-secondary btn-lg" id="result-reset-btn">Process Another File</button>
+            </div>
+
+            <div class="ad-slot-wrapper" style="margin-top: 2rem;">
+              <span class="ad-slot-label">Advertisement</span>
+              <div class="ad-slot ad-slot--result" data-ad-slot="resultBottom" data-ad-format="horizontal" data-size-hint="728&times;90 / Responsive Result Banner"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="tool-sidebar" aria-label="Tool tips and advertisement">
+          <div class="sidebar-info-card">
+            <h3>Image Layout Tips</h3>
+            <ul>
+              <li>Use <strong>Auto</strong> orientation when mixing vertical phone photos and wide landscape screenshots.</li>
+              <li>Pick <strong>A4</strong> with a Small Margin for printable receipts and scanned notes.</li>
+              <li>Original JPG/PNG bytes are embedded directly without server upload.</li>
+            </ul>
+          </div>
+
+          <div class="ad-slot-wrapper" style="margin-top: 0;">
+            <span class="ad-slot-label">Advertisement</span>
+            <div class="ad-slot ad-slot--rectangle" data-ad-slot="toolSidebar" data-ad-format="rectangle" data-size-hint="300&times;250 / 336&times;280 Rectangle"></div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="how-to-heading">
+        <div class="section-header">
+          <h2 id="how-to-heading">How to Convert Images to PDF in 3 Steps</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Select Your Photos</h3>
+            <p>Drop JPG or PNG images from your camera roll or computer into the upload area.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>Order &amp; Format Pages</h3>
+            <p>Drag thumbnails into order and choose A4, US Letter, or Fit-to-Image with your preferred margin.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Create &amp; Save PDF</h3>
+            <p>Click "Create PDF" to assemble every image inside a background Web Worker and download immediately.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <article class="prose-card">
+          <h2>Private Photo-to-PDF Conversion on Mobile &amp; Desktop</h2>
+          <p>
+            Turning scanned receipts, handwritten homework, passport photos, or whiteboard snapshots into a single PDF shouldn't require uploading personal pictures to unknown cloud servers. EasyConvert runs the entire image-to-PDF pipeline locally in your browser using <code>pdf-lib</code> inside a Web Worker.
+          </p>
+          <p>
+            You control the exact page presentation—fit photos onto standard A4 or US Letter sheets for clean printing, let Auto Orientation rotate each page to match landscape vs portrait shots, or choose Fit to Image to eliminate white borders completely. Every image stays strictly on your device from selection to download.
+          </p>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="tool-faq-heading">
+        <div class="section-header">
+          <h2 id="tool-faq-heading">Images to PDF FAQ</h2>
+        </div>
+        <div class="faq-list" style="max-width: 820px; margin: 0 auto;">
+          <details class="faq-item">
+            <summary>Can I combine both JPG and PNG images in the same PDF?</summary>
+            <div class="faq-answer">
+              Yes! You can mix JPG and PNG files freely in the same upload queue, reorder them, and export them together into one PDF.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Are my photos shrunk or watermarked?</summary>
+            <div class="faq-answer">
+              No watermarks are ever added, and your images are scaled cleanly to fit your chosen page dimensions without lossy re-encoding.
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <div id="related-tools-mount" data-current-tool="images-to-pdf"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="assets/js/ui.js"></script>
+  <script type="module" src="assets/js/tools/images-to-pdf.js"></script>
+</body>
+</html>

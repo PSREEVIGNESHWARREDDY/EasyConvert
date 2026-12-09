@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://pagead2.googlesyndication.com https://www.google.com https://googleads.g.doubleclick.net; connect-src 'self' blob: https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net; worker-src 'self' blob: https://cdn.jsdelivr.net; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; object-src 'none'; base-uri 'self';" />
+  <title>PDF to Images Online Free — Convert PDF to JPG or PNG ZIP | EasyConvert</title>
+  <meta name="description" content="Convert PDF pages to high-resolution JPG or PNG images directly in your browser. Download every page bundled in a ZIP archive with zero server uploads." />
+  <meta name="keywords" content="pdf to images online free, pdf to jpg converter, pdf to png zip, extract images from pdf pages" />
+  <link rel="canonical" href="https://easyconvert.example/pdf-to-images.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PDF to Images (JPG / PNG) Online Free — EasyConvert" />
+  <meta property="og:description" content="Render every PDF page as crisp JPG or PNG images and download them as one ZIP privately in your browser." />
+  <meta property="og:url" content="https://easyconvert.example/pdf-to-images.html" />
+  <meta property="og:image" content="https://easyconvert.example/assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/tools.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "EasyConvert PDF to Images",
+        "url": "https://easyconvert.example/pdf-to-images.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Export every PDF page to JPG or PNG images packaged in a ZIP archive locally in your browser."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should I choose JPG or PNG output?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose JPG for smaller file sizes on photo-heavy documents and presentations, or PNG for sharpest text, diagrams, and lossless edges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are multi-page PDFs delivered?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All rendered page images are numbered sequentially and bundled into a single downloadable ZIP file."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="ad-slot-wrapper">
+        <span class="ad-slot-label">Advertisement</span>
+        <div class="ad-slot ad-slot--banner" data-ad-slot="headerBanner" data-ad-format="horizontal" data-size-hint="728&times;90 / Responsive Leaderboard"></div>
+      </div>
+
+      <section class="tool-page-header">
+        <span class="privacy-pill">Processed Locally &bull; Files Never Leave Your Device</span>
+        <h1>PDF to Images (JPG / PNG)</h1>
+        <p>Export every page of your PDF as high-resolution JPG or PNG images, neatly packaged in one ZIP download.</p>
+      </section>
+
+      <div class="tool-workspace-layout tool-workspace-layout--with-sidebar">
+        <section class="tool-card-shell" aria-label="PDF to Images workspace">
+          <div id="tool-error-box" class="alert alert-danger hidden" role="alert" style="margin-bottom: 1rem;">
+            <strong>Error:</strong> <span id="tool-error-text"></span>
+          </div>
+
+          <div id="stage-upload">
+            <div class="dropzone" id="tool-dropzone" tabindex="0" role="button" aria-label="Upload a PDF file to convert to images">
+              <input type="file" id="tool-file-input" accept=".pdf,application/pdf" class="sr-only" />
+              <div class="dropzone-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><rect x="8" y="12" width="8" height="6" rx="1"/></svg>
+              </div>
+              <h2>Drop your PDF file here</h2>
+              <p class="dropzone-hint">Select a PDF document (up to 100 MB) to convert each page to JPG or PNG.</p>
+              <div class="dropzone-actions">
+                <button type="button" class="btn btn-primary btn-lg" id="tool-browse-btn">Select PDF File</button>
+              </div>
+              <div class="dropzone-privacy-note">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                100% browser-based &mdash; zero server uploads
+              </div>
+            </div>
+          </div>
+
+          <div id="stage-options" class="hidden">
+            <div class="workspace-toolbar">
+              <div class="workspace-summary" id="pdf2img-workspace-summary">Document loaded</div>
+              <button type="button" class="btn btn-ghost btn-sm" id="workspace-clear-btn">Choose Another PDF</button>
+            </div>
+
+            <div class="options-panel">
+              <h3>Export Settings</h3>
+              <div class="option-choice-group" style="margin-bottom: 1rem;">
+                <label class="choice-card">
+                  <input type="radio" name="pdf2img-format" value="jpeg" checked />
+                  <strong>JPG Images</strong>
+                  <span>Smaller ZIP size, fast sharing</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="pdf2img-format" value="png" />
+                  <strong>PNG Images</strong>
+                  <span>Lossless clarity for text &amp; diagrams</span>
+                </label>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label" for="pdf2img-scale">Render Resolution</label>
+                <select id="pdf2img-scale" class="form-control">
+                  <option value="1.5">Standard (1.5&times; &middot; Fast)</option>
+                  <option value="2" selected>High Resolution (2&times; &middot; Recommended)</option>
+                  <option value="3">Ultra Crisp (3&times; &middot; Print Ready)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="process-action-bar">
+              <span style="font-size: 0.85rem; color: var(--color-text-subtle);">All pages are numbered sequentially inside a single ZIP.</span>
+              <button type="button" class="btn btn-primary btn-lg" id="pdf2img-process-btn">Convert to Images</button>
+            </div>
+          </div>
+
+          <div id="stage-progress" class="progress-state hidden" aria-live="polite">
+            <div class="progress-spinner" aria-hidden="true"></div>
+            <h2>Rendering PDF Pages...</h2>
+            <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-bar-fill" id="progress-bar-fill"></div>
+            </div>
+            <p class="progress-status-text" id="progress-status-text">Starting conversion...</p>
+          </div>
+
+          <div id="stage-result" class="result-state hidden">
+            <div class="result-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h2>Images Ready in ZIP!</h2>
+            <p id="result-summary" style="color: var(--color-text-muted);"></p>
+            <div class="result-stats" id="result-stats"></div>
+            <div id="result-warning" class="alert alert-warning hidden" style="margin-bottom: 1rem;"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-accent btn-lg" id="result-download-btn">Download ZIP Archive</button>
+              <button type="button" class="btn btn-secondary btn-lg" id="result-reset-btn">Process Another File</button>
+            </div>
+
+            <div class="ad-slot-wrapper" style="margin-top: 2rem;">
+              <span class="ad-slot-label">Advertisement</span>
+              <div class="ad-slot ad-slot--result" data-ad-slot="resultBottom" data-ad-format="horizontal" data-size-hint="728&times;90 / Responsive Result Banner"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="tool-sidebar" aria-label="Tool tips and advertisement">
+          <div class="sidebar-info-card">
+            <h3>Export Highlights</h3>
+            <ul>
+              <li>Uses PDF.js rendering right inside your browser canvas.</li>
+              <li>2&times; resolution produces sharp images suitable for slides, social posts, and documents.</li>
+              <li>Clean ZIP packaging via JSZip—no server ever touches your PDF.</li>
+            </ul>
+          </div>
+
+          <div class="ad-slot-wrapper" style="margin-top: 0;">
+            <span class="ad-slot-label">Advertisement</span>
+            <div class="ad-slot ad-slot--rectangle" data-ad-slot="toolSidebar" data-ad-format="rectangle" data-size-hint="300&times;250 / 336&times;280 Rectangle"></div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="how-to-heading">
+        <div class="section-header">
+          <h2 id="how-to-heading">How to Convert PDF to Images in 3 Steps</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Choose Your PDF</h3>
+            <p>Drop or select any non-encrypted PDF document from your phone or computer.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>Select Format &amp; Quality</h3>
+            <p>Pick JPG for compact sharing or PNG for crisp lossless graphics, and choose your preferred resolution.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Download ZIP</h3>
+            <p>Click "Convert to Images" and save the generated ZIP archive containing every numbered page image.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <article class="prose-card">
+          <h2>Turn PDF Pages into Shareable JPG &amp; PNG Files Privately</h2>
+          <p>
+            Whether you need to embed a chart from a PDF report into a slide deck, share a flyer on social media, or attach a certificate to a portal that only accepts JPG/PNG uploads, converting PDF pages into standard images is essential. EasyConvert renders every page locally using Mozilla's PDF.js engine and packages the images into a ZIP archive with JSZip.
+          </p>
+          <p>
+            Because all rendering happens inside your device's browser memory, confidential presentations, invoices, and scanned IDs are never sent over the internet. Pick 2&times; or 3&times; resolution for razor-sharp typography, and download your entire image set in seconds.
+          </p>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="tool-faq-heading">
+        <div class="section-header">
+          <h2 id="tool-faq-heading">PDF to Images FAQ</h2>
+        </div>
+        <div class="faq-list" style="max-width: 820px; margin: 0 auto;">
+          <details class="faq-item">
+            <summary>Can I convert a 20-page PDF on a mobile phone?</summary>
+            <div class="faq-answer">
+              Yes. EasyConvert renders pages one at a time and cleans up memory after each page so mobile browsers stay responsive. For very large PDFs on older phones, 1.5&times; or 2&times; resolution works fastest.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Why is my download a ZIP file?</summary>
+            <div class="faq-answer">
+              Bundling all pages into a single ZIP file lets you download multi-page documents with one click and keeps page order preserved via zero-padded filenames.
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <div id="related-tools-mount" data-current-tool="pdf-to-images"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="assets/js/ui.js"></script>
+  <script type="module" src="assets/js/tools/pdf-to-images.js"></script>
+</body>
+</html>

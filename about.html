@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://pagead2.googlesyndication.com https://www.google.com https://googleads.g.doubleclick.net; connect-src 'self' blob: https://cdn.jsdelivr.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net; worker-src 'self' blob: https://cdn.jsdelivr.net; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; object-src 'none'; base-uri 'self';" />
+  <title>About EasyConvert — Private Browser-Based PDF Toolkit</title>
+  <meta name="description" content="Learn how EasyConvert processes PDFs 100% locally in your browser without uploading files to any server." />
+  <link rel="canonical" href="https://easyconvert.example/about.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About EasyConvert — Private PDF Tools" />
+  <meta property="og:description" content="Built for privacy, speed, and mobile usability with zero server uploads." />
+  <meta property="og:url" content="https://easyconvert.example/about.html" />
+  <meta property="og:image" content="https://easyconvert.example/assets/img/og-cover.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1>About EasyConvert</h1>
+        <p>A fast, accessible PDF toolkit engineered so your private documents never leave your device.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <article class="content-article">
+        <h2>Our Mission: Privacy Without Compromise</h2>
+        <p>
+          Everyday tasks—merging tax receipts, shrinking a scanned certificate under 100 KB for an exam portal, or rotating a sideways contract—should not require handing personal files over to a stranger's cloud server.
+        </p>
+        <p>
+          EasyConvert was created to offer an intuitive, mobile-friendly alternative to server-based PDF websites. Every tool runs directly inside your browser using modern JavaScript, HTML5 Canvas, and Web Workers.
+        </p>
+
+        <h2>How Client-Side Processing Works</h2>
+        <ul>
+          <li><strong>Zero Uploads:</strong> When you choose a file, your browser reads it directly from local storage into memory—no HTTP upload request is ever made.</li>
+          <li><strong>Background Web Workers:</strong> Heavy PDF structure operations run off the main UI thread so your screen stays responsive even on large files.</li>
+          <li><strong>Automatic Memory Cleanup:</strong> Temporary object URLs are revoked after download and file references are cleared from memory once you finish or reset.</li>
+        </ul>
+
+        <h2>What EasyConvert Offers Today</h2>
+        <p>
+          Phase 1 includes six core tools crafted for speed and reliability across desktop and mobile browsers: <a href="merge-pdf.html">Merge PDF</a>, <a href="split-pdf.html">Split PDF</a>, <a href="compress-pdf.html">Compress PDF</a> (including exact KB targeting), <a href="images-to-pdf.html">Images to PDF</a>, <a href="pdf-to-images.html">PDF to Images</a>, and <a href="rotate-pdf.html">Rotate PDF</a>.
+        </p>
+
+        <h2>Sustainable &amp; Free</h2>
+        <p>
+          EasyConvert is free to use without accounts, subscriptions, or watermarks. We support hosting and ongoing development through respectful, consent-gated advertising that never interferes with file upload areas or action buttons.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="assets/js/ui.js"></script>
+</body>
+</html>
